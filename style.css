@@ -1,0 +1,195 @@
+:root { 
+    --cream: #fff6e9; 
+    --pink: #f6c9d0; 
+    --plum: #5b3b63; 
+    --sage: #cfe3cd; 
+}
+
+* { 
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+
+body {
+  font-family: "Pixelify Sans", monospace; 
+  color: var(--plum);
+  display: grid; 
+  place-items: center; 
+  height: 100vh; 
+  overflow: hidden;
+}
+main {
+  width: 380px; 
+  height: 680px; 
+  padding: 10px; 
+  display: flex; 
+  flex-direction: column; 
+  gap: 8px;
+  background: var(--cream); 
+  border: 4px solid var(--plum);
+  border-radius: 14px;
+  box-shadow: inset 0 0 0 4px var(--pink);
+}
+header { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    font-size: 20px; 
+    padding: 2px 4px; 
+    -webkit-app-region: drag; 
+}
+
+header div { 
+    display: flex; 
+    gap: 4px; -webkit-app-region: no-drag; 
+}
+
+button, select, input {
+  font: inherit; 
+  color: inherit; 
+  background: var(--cream);
+  border: 2px solid var(--plum); 
+  border-radius: 6px; 
+  padding: 4px 10px;
+}
+
+button { 
+    cursor: pointer; 
+    box-shadow: 0 3px 0 var(--plum); 
+}
+
+button:active { 
+    transform: translateY(3px);
+    box-shadow: none; 
+}
+
+#scene { 
+    width: 100%; 
+    flex-shrink: 0; 
+    border: 3px solid var(--plum); 
+    border-radius: 80px 80px 8px 8px; 
+}
+
+.stars { 
+    animation: twinkle 2s steps(2) infinite; 
+}
+
+@keyframes twinkle { 
+    50% { 
+        opacity: .3; 
+    } 
+}
+
+nav { 
+    display: flex;
+    gap: 6px; 
+}
+
+nav button { 
+    flex: 1; 
+    padding: 4px; 
+}
+
+nav button.on { 
+    background: var(--pink); 
+}
+
+section { 
+    display: none; 
+    flex: 1; 
+    min-height: 0; 
+    flex-direction: column; 
+    gap: 6px; 
+    text-align: center; 
+}
+
+section.on { 
+    display: flex; 
+}
+
+h1 { 
+    font-size: 20px; 
+    font-weight: 600; 
+}
+
+.small { 
+    font-size: 13px; 
+}
+
+#countdown { 
+    font-size: 34px; 
+    line-height: 1.1; 
+}
+
+ul { 
+    list-style: none; 
+}
+
+li { 
+    display: flex; 
+    justify-content: space-between; 
+    padding: 3px 12px; 
+    border-radius: 6px; 
+}
+
+li.next { 
+    background: var(--sage); 
+    border: 2px solid var(--plum); 
+}
+
+#verses { 
+    flex: 1; 
+    overflow-y: auto; 
+}
+
+.ayah { 
+    padding: 8px; 
+    border-bottom: 2px dashed var(--pink); 
+    cursor: pointer; 
+}
+
+.ayah.on { 
+    background: var(--sage); 
+}
+
+.arabic { 
+    font-family: "Amiri", serif; 
+    font-size: 24px; 
+    line-height: 2; 
+    direction: rtl; 
+}
+
+.row { 
+    display: flex; 
+    justify-content: center;
+    gap: 14px; 
+    padding-bottom: 4px; 
+}
+
+#bead { 
+    width: 140px; 
+    height: 140px; 
+    border-radius: 50%; 
+    margin: 0 auto; 
+    font-size: 48px; 
+    background: var(--pink); 
+}
+
+#reset { 
+    align-self: center;
+}
+
+form { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 10px; 
+    text-align: left; 
+}
+
+label { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 3px; 
+    font-size: 14px; 
+}

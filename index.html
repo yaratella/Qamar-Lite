@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>noor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri&family=Pixelify+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <span>☪ Qamar-Lite</span>
+    <div>
+      <button id="min" aria-label="Minimize">_</button>
+      <button id="close" aria-label="Close">×</button>
+    </div>
+  </header>
+
+  <svg id="scene" viewBox="0 0 160 90" shape-rendering="crispEdges">
+    <rect id="sky" width="160" height="90" fill="#2b2a5e"/>
+    <path d="M128 10h8v3h-5v3h-3v9h3v3h5v3h-8v-3h-4v-3h-3v-9h3v-3h4z" fill="#ffe9a8"/>
+    <g class="stars" fill="#fff">
+      <path d="M14 12h2v2h-2zM40 8h1v1h-1zM58 20h2v2h-2zM100 9h1v1h-1zM150 34h2v2h-2zM24 32h1v1h-1zM110 27h1v1h-1z"/>
+    </g>
+    <g fill="#171334">
+      <path d="M22 40h4v-6h2v6h4v50H22zM128 40h4v-6h2v6h4v50h-10z"/>
+      <path d="M79 26h2v8h6v4h8v5h5v7h4v10h6v30H50V60h6V50h4v-7h5v-5h8v-4h6z"/>
+      <path d="M34 70h4v-6h10v6h4v20H34zM108 70h4v-6h10v6h4v20h-18zM0 80h160v10H0z"/>
+    </g>
+    <path d="M76 70h8v4h3v16H73V74h3zM58 68h5v8h-5zM97 68h5v8h-5zM40 72h4v6h-4zM116 72h4v6h-4zM25 46h4v5h-4zM131 46h4v5h-4z" fill="#ffc96b"/>
+  </svg>
+
+  <nav>
+    <button data-tab="times" class="on">Prayers</button>
+    <button data-tab="quran">Quran</button>
+    <button data-tab="tasbih">Tasbih</button>
+    <button data-tab="settings">⚙</button>
+  </nav>
+
+  <section id="times" class="on">
+    <p id="date" class="small"></p>
+    <h1 id="next">Set your city in ⚙</h1>
+    <p id="countdown">--:--:--</p>
+    <ul id="list"></ul>
+    <p id="qibla" class="small"></p>
+  </section>
+
+  <section id="quran">
+    <select id="surah" aria-label="Surah"></select>
+    <div id="verses"></div>
+    <div class="row">
+      <button id="prev" aria-label="Previous ayah">⏮</button>
+      <button id="play" aria-label="Play or pause">▶</button>
+      <button id="skip" aria-label="Next ayah">⏭</button>
+    </div>
+  </section>
+
+  <section id="tasbih">
+    <p id="dhikr" class="arabic"></p>
+    <button id="bead">0</button>
+    <p class="small">tap or press space</p>
+    <button id="reset">reset</button>
+  </section>
+
+  <section id="settings">
+    <form id="form">
+      <label>City <input id="city" required placeholder="e.g. Chicago"></label>
+      <label>Calculation method
+        <select id="method">
+          <option value="2">ISNA (North America)</option>
+          <option value="3">Muslim World League</option>
+          <option value="4">Umm al-Qura, Makkah</option>
+          <option value="5">Egyptian</option>
+          <option value="1">Karachi</option>
+          <option value="13">Diyanet (Turkey)</option>
+        </select>
+      </label>
+      <label>Asr time
+        <select id="school">
+          <option value="0">Standard (Shafi, Maliki, Hanbali)</option>
+          <option value="1">Hanafi</option>
+        </select>
+      </label>
+      <button>save</button>
+      <p id="status" class="small"></p>
+    </form>
+  </section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

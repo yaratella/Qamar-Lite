@@ -1,0 +1,7 @@
+{
+    "name": "qamar-lite",
+    "version": "1.0.0",
+    "main": "main.cjs",
+    "scripts": {"start": "electron ."},
+    "devDependencies": {"electron": "latest"}
+}
